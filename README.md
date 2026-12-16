@@ -6,6 +6,16 @@ Demo story: an AI agent almost buys fake USDC. The code says USDC, but the issue
 
 Built for Stellar Hacks Full Orbit, deadline 29 Dec 2026.
 
+Live demo: https://guard402.vercel.app
+
+Try the free human check API:
+
+```bash
+curl "https://guard402.vercel.app/api/check?code=USDC&issuer=GDZQLLWQVFDOUMAEPDHP56ZWVD7VCC7F2SNL656KWSJNRHJ6KIXGAEUR&network=mainnet"
+```
+
+Verified live on 16 Dec 2026: fake USDC scored 0/100 High risk, real Circle USDC scored 86/100 Looks OK, unpaid agent API returned HTTP 402.
+
 ## How to run
 
 One command after install:
